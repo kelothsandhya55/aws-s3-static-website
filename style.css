@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.6; }
+.hero { min-height: 390px; background: #102a43; color: white; padding: 24px max(7%, calc((100% - 1000px)/2)); }
+nav { display: flex; justify-content: space-between; align-items: center; }
+nav a { color: white; text-decoration: none; }
+.brand { font-weight: 700; }
+main { max-width: 720px; padding: 58px 0 48px; }
+.eyebrow { color: #9fd3e8; letter-spacing: 2px; font-size: 12px; font-weight: bold; }
+h1 { font-size: clamp(38px, 7vw, 60px); line-height: 1.1; margin: 12px 0; }
+.intro { font-size: 18px; color: #e5edf3; max-width: 600px; }
+.button { display: inline-block; margin-top: 14px; padding: 11px 18px; border-radius: 6px; background: #d8f3f0; color: #102a43; text-decoration: none; font-weight: bold; }
+.section { max-width: 900px; margin: auto; padding: 42px 24px; }
+.section h2 { color: #102a43; margin-top: 0; }
+.shaded { max-width: none; background: #f2f6f8; padding-left: max(24px, calc((100% - 852px)/2)); padding-right: max(24px, calc((100% - 852px)/2)); }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chips span { background: white; border: 1px solid #d8e2e8; border-radius: 20px; padding: 7px 13px; }
+.project { border: 1px solid #d8e2e8; border-radius: 10px; padding: 18px; }
+.project h3 { margin-top: 0; }
+.muted, footer { color: #607080; }
+footer { text-align: center; padding: 22px; font-size: 14px; }
